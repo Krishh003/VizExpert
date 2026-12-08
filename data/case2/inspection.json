@@ -1,0 +1,8 @@
+{
+  "alignment_anchor": 32,
+  "methods": {
+    "contour": [2, 32],
+    "metal_fastener": [28, 29, 30, 31],
+    "side_fastener": [15, 19]
+  }
+}

@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+/data/**/BG_*.png
+/data/**/FG_*.png
+/data/**/Mask_*.bmp
+/data/**/0000.json
+/outputs/

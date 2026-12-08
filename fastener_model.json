@@ -1,0 +1,28 @@
+{
+  "feature_names": [
+    "rim_highlight",
+    "recess_contrast",
+    "interior_texture"
+  ],
+  "mean": [
+    22.720000000000027,
+    -3.8,
+    30.829999999999995
+  ],
+  "scale": [
+    26.522511193324082,
+    14.754999152829525,
+    19.862530050323397
+  ],
+  "weights": [
+    0.5728468748583168,
+    -0.2569095035562368,
+    0.3456039893475769
+  ],
+  "bias": 0.4,
+  "margin": 0.12,
+  "training_crops": 10,
+  "holdout_mounting_slots": 9,
+  "holdout_correct": 10,
+  "case_holdout_correct": 8
+}
